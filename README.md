@@ -1,4 +1,5 @@
 # Search Engine
+*Created: 2019-02-08*
 
 A Python **search engine** built as an **Information Retrieval** assignment.
 
